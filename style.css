@@ -5,7 +5,7 @@
     padding-bottom: 100px;
 }
 
-/* ── Liquid Nav ── */
+
 .liquid-nav {
     position: fixed;
     bottom: 24px;
@@ -205,7 +205,7 @@ body.dark-theme .footer-custom {
     background-color: #0a0a0a;
 }
 
-/* ── Footer ── */
+
 .footer-custom {
     background-color: #111111;
 }
@@ -229,7 +229,6 @@ body.dark-theme .footer-custom {
     transform: translateY(-3px);
 }
 
-/* ── Team cards ── */
 .team-flag {
     width: 90px;
     height: 60px;
@@ -246,7 +245,6 @@ body.dark-theme .footer-custom {
     box-shadow: 0 12px 28px rgba(0,0,0,0.13) !important;
 }
 
-/* ── Hero banner ── */
 .hero-banner {
     background: linear-gradient(135deg, #1a1a2e 0%, #16213e 60%, #0f3460 100%);
     box-shadow: 0 8px 32px rgba(15, 52, 96, 0.3);
