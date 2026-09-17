@@ -1,14 +1,12 @@
-﻿const navList      = document.querySelector('.liquid-nav__list');
-const navItems     = document.querySelectorAll('.liquid-nav__item');
-const indicator    = document.querySelector('.liquid-nav__indicator');
-const themeButton  = document.querySelector('.theme-toggle');
+﻿const navList     = document.querySelector('.liquid-nav__list');
+const navItems    = document.querySelectorAll('.liquid-nav__item');
+const indicator   = document.querySelector('.liquid-nav__indicator');
+const themeButton = document.querySelector('.theme-toggle');
 
 function moveIndicator(item) {
     if (!indicator || !item || !navList) return;
-
     const listRect = navList.getBoundingClientRect();
     const itemRect = item.getBoundingClientRect();
-
     indicator.style.left  = (itemRect.left - listRect.left) + 'px';
     indicator.style.width = itemRect.width + 'px';
 }
@@ -16,10 +14,8 @@ function moveIndicator(item) {
 function initIndicator() {
     const active = document.querySelector('.liquid-nav__item.pre-active, .liquid-nav__item.active');
     if (!indicator || !active) return;
-
     indicator.style.transition = 'none';
     moveIndicator(active);
-
     requestAnimationFrame(() => {
         requestAnimationFrame(() => {
             indicator.style.transition = '';
@@ -30,11 +26,9 @@ function initIndicator() {
 navItems.forEach((item) => {
     item.addEventListener('click', () => {
         const themeItem = themeButton?.closest('.liquid-nav__item');
-
         if (item === themeItem) return;
 
         navItems.forEach((n) => n.classList.remove('pre-active', 'active', 'is-clicking'));
-
         item.classList.add('active', 'is-clicking');
         item.addEventListener('animationend', () => {
             item.classList.remove('is-clicking');
@@ -55,8 +49,8 @@ window.addEventListener('resize', () => {
     }
 });
 
+// Dark mode
 const savedTheme = localStorage.getItem('theme');
-
 if (savedTheme === 'dark') {
     document.body.classList.add('dark-theme');
     const icon = themeButton?.querySelector('.liquid-nav__icon i');
@@ -68,7 +62,6 @@ themeButton?.addEventListener('click', (e) => {
     document.body.classList.toggle('dark-theme');
     const isDark = document.body.classList.contains('dark-theme');
     localStorage.setItem('theme', isDark ? 'dark' : 'light');
-
     const icon = themeButton.querySelector('.liquid-nav__icon i');
     if (icon) icon.className = isDark ? 'fa-solid fa-moon' : 'fa-solid fa-sun';
 });

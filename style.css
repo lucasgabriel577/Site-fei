@@ -1,54 +1,11 @@
 ﻿body {
     font-family: 'Inter', sans-serif;
-    background-color: #f5f5f7;
     -webkit-font-smoothing: antialiased;
+    background-color: #f5f5f7;
     padding-bottom: 100px;
 }
 
-.hero-banner {
-    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 60%, #0f3460 100%);
-    box-shadow: 0 8px 32px rgba(15, 52, 96, 0.3);
-}
-
-.team-flag {
-    width: 90px;
-    height: 60px;
-    object-fit: contain;
-    display: block;
-}
-
-.team-card {
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.team-card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 12px 28px rgba(0,0,0,0.13) !important;
-}
-
-.footer-custom {
-    background-color: #111111;
-}
-
-.social-btn {
-    display: inline-grid;
-    place-items: center;
-    width: 40px;
-    height: 40px;
-    color: #fff;
-    text-decoration: none;
-    font-size: 18px;
-    border-radius: 10px;
-    background-color: rgba(255,255,255,0.08);
-    transition: background-color 0.2s ease, transform 0.2s ease;
-}
-
-.social-btn:hover {
-    background-color: rgba(255,255,255,0.18);
-    color: #fff;
-    transform: translateY(-3px);
-}
-
+/* ── Liquid Nav ── */
 .liquid-nav {
     position: fixed;
     bottom: 24px;
@@ -177,6 +134,7 @@
     height: 100%;
 }
 
+/* ── Dark theme ── */
 body.dark-theme {
     background-color: #0d0d0f;
     color: #f0f0f0;
@@ -188,6 +146,7 @@ body.dark-theme .card {
     color: #f0f0f0;
 }
 
+body.dark-theme .text-body-secondary,
 body.dark-theme .text-secondary {
     color: #aaaaaa !important;
 }
@@ -244,4 +203,51 @@ body.dark-theme .liquid-nav__item.active .liquid-nav__label {
 
 body.dark-theme .footer-custom {
     background-color: #0a0a0a;
+}
+
+/* ── Footer ── */
+.footer-custom {
+    background-color: #111111;
+}
+
+.social-btn {
+    display: inline-grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    border-radius: 10px;
+    background-color: rgba(255,255,255,0.08);
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.social-btn:hover {
+    background-color: rgba(255,255,255,0.18);
+    color: #fff;
+    transform: translateY(-3px);
+}
+
+/* ── Team cards ── */
+.team-flag {
+    width: 90px;
+    height: 60px;
+    object-fit: contain;
+    display: block;
+}
+
+.team-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.team-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.13) !important;
+}
+
+/* ── Hero banner ── */
+.hero-banner {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 60%, #0f3460 100%);
+    box-shadow: 0 8px 32px rgba(15, 52, 96, 0.3);
 }
