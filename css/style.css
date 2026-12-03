@@ -203,6 +203,126 @@ body {
     background-color: #111111;
 }
 
+.affiliate-page {
+    max-width: 960px;
+    padding-bottom: 150px !important;
+}
+
+.affiliate-heading {
+    padding: 2rem 1rem 1rem;
+}
+
+.affiliate-heading h1 {
+    color: #172033;
+    letter-spacing: -.045em;
+}
+
+.affiliate-heading p {
+    max-width: 540px;
+}
+
+.affiliate-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    padding: .5rem .85rem;
+    border: 1px solid rgba(15, 52, 96, .12);
+    border-radius: 999px;
+    color: #174b7a;
+    background: rgba(255, 255, 255, .72);
+    font-size: .75rem;
+    font-weight: 800;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+}
+
+.affiliate-card {
+    border: 1px solid rgba(31, 49, 77, .08) !important;
+    box-shadow: 0 24px 70px rgba(27, 44, 70, .12) !important;
+}
+
+.affiliate-mode {
+    border-radius: 14px;
+    background: #f1f3f7;
+}
+
+.affiliate-mode .btn {
+    min-height: 44px;
+    color: #667085;
+    font-weight: 700;
+}
+
+.affiliate-mode .btn.is-selected {
+    color: #172033;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(25, 39, 61, .1);
+}
+
+.affiliate-card .form-control,
+.affiliate-card .btn {
+    min-height: 46px;
+}
+
+.affiliate-password-group .form-control {
+    border-right: 0;
+}
+
+.affiliate-password-group .btn {
+    border-color: #dee2e6;
+    color: #667085;
+}
+
+.affiliate-submit {
+    --bs-btn-bg: #174b7a;
+    --bs-btn-border-color: #174b7a;
+    --bs-btn-hover-bg: #10395f;
+    --bs-btn-hover-border-color: #10395f;
+    --bs-btn-active-bg: #0d304f;
+    --bs-btn-active-border-color: #0d304f;
+}
+
+.affiliate-footnote {
+    color: #667085;
+    font-size: .78rem;
+    line-height: 1.55;
+}
+
+.affiliate-footnote i {
+    color: #174b7a;
+}
+
+.affiliate-status:empty {
+    display: none;
+}
+
+body.dark-theme .affiliate-heading h1 {
+    color: #f0f0f0;
+}
+
+body.dark-theme .affiliate-eyebrow {
+    color: #c9e3ff;
+    background: rgba(35, 35, 40, .8);
+    border-color: rgba(255, 255, 255, .12);
+}
+
+body.dark-theme .affiliate-mode {
+    background: #28282c;
+}
+
+body.dark-theme .affiliate-mode .btn.is-selected {
+    color: #f0f0f0;
+    background: #3a3a40;
+}
+
+body.dark-theme .affiliate-password-group .btn {
+    color: #ddd;
+    border-color: #3a3a3c;
+}
+
+body.dark-theme .affiliate-footnote,
+body.dark-theme .affiliate-footnote i {
+    color: #b6c8dc;
+}
+
 .social-btn {
     position: relative;
     isolation: isolate;
@@ -508,4 +628,8 @@ body.dark-theme .liquid-nav__item.active .liquid-nav__label {
 
 body.dark-theme .footer-custom {
     background-color: #0a0a0a;
+}
+
+.liquid-nav__item[hidden] {
+    display: none !important;
 }
